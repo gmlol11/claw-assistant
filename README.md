@@ -154,7 +154,7 @@ python3 skills/export_data/bin/export_data.py --type ideas --format json
 
 ## Планы
 
-- [ ] Перенос на Mac mini
+- [x] Перенос на Mac mini
 - [ ] RAG-поиск по базе знаний
 - [ ] Веб-интерфейс для просмотра данных
 - [ ] Интеграция с календарём и задачами
