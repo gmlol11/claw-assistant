@@ -3,8 +3,10 @@
 *.env
 config/*.local.*
 config/secrets.*
+config/config.local.*
 *.key
 *.pem
+*.token
 
 # local data / memory
 data/

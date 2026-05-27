@@ -1,0 +1,36 @@
+# Claw Assistant — пример конфигурации
+# Скопируй в config.local.yaml и заполни своими данными:
+#   cp config/config.example.yaml config/config.local.yaml
+#
+# ВНИМАНИЕ: config.local.yaml исключён из git. Не коммить реальные токены.
+
+telegram:
+  # Токен Telegram-бота от @BotFather
+  token: "REPLACE_WITH_YOUR_BOT_TOKEN"
+
+  # Telegram ID пользователей, которым разрешён доступ в личке
+  allowlist:
+    - 123456789
+
+  # ID групп, в которых работает бот
+  group_allowlist:
+    - -1001234567890
+
+  # Требовать упоминание бота в группах (@botname)
+  require_mention: true
+
+# Модель OpenClaw (поддерживает OpenAI-совместимые провайдеры)
+model: "openai/gpt-4.1-mini"
+
+openai:
+  # API-ключ OpenAI или совместимого провайдера
+  api_key: "REPLACE_WITH_YOUR_API_KEY"
+  # Опционально: базовый URL для кастомных провайдеров
+  # base_url: "https://api.openai.com/v1"
+
+# Пути к данным (по умолчанию ~/projects/claw-assistant/data/)
+# data_dir: "~/projects/claw-assistant/data"
+
+# Логирование
+logging:
+  level: "INFO"   # DEBUG, INFO, WARNING, ERROR
